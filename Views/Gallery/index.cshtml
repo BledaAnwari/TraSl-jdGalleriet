@@ -1,34 +1,22 @@
-@model IEnumerable<TraSlöjdGalleriet.Models.Artwork>
+@model IEnumerable<TraSlöjd.Models.Artwork>
 
 @{
-    ViewData["Title"] = "Galleri";
+    var category = ViewData["Category"] as string ?? "Alla";
 }
 
-<h1>Uppfinnarens Galleri</h1>
-<p>Här visas några av de tokiga träslöjds-alster som uppfinnaren har skapat.</p>
+<h1>Galleri</h1>
+<h2>Kategori: @category</h2>
 
-<div class="row">
-    @foreach (var item in Model)
-    {
-        <div class="col-md-4 mb-3">
-            <div class="card">
-                @if (!string.IsNullOrWhiteSpace(item.ImageUrl))
-                {
-                    <img class="card-img-top" src="@item.ImageUrl" alt="@item.Title" />
-                }
-
-                <div class="card-body">
-                    <h5 class="card-title">@item.Title</h5>
-                    <p class="card-text">@item.Description</p>
-                    <p class="card-text">
-                        <strong>Kategori:</strong> @item.Category <br />
-                        <strong>Pris:</strong> @item.Price kr
-                    </p>
-
-                    @* Frivilligt, om du gör Details *@
-                    @* <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-primary">Mer info</a> *@
-                </div>
-            </div>
-        </div>
-    }
-</div>
+<ul>
+@foreach (var a in Model)
+{
+    <li>
+        <a asp-controller="Gallery" asp-action="Details" asp-route-id="@a.Id">
+            @a.Title
+        </a>
+        <div>@a.Description</div>
+        <div><strong>Kategori:</strong> @a.Category</div>
+        <div><strong>Pris:</strong> @a.Price kr</div>
+    </li>
+}
+</ul>

@@ -1,0 +1,37 @@
+@model TraSlöjd.Models.Artwork
+
+@{
+    ViewData["Title"] = Model?.Title ?? "Detaljer";
+}
+
+@if (Model is null)
+{
+    <h1>Hittade inte alstret</h1>
+    <p>Det verkar som att alstret inte finns.</p>
+    <p><a asp-action="Index">Tillbaka</a></p>
+    return;
+}
+
+<h1>@Model.Title</h1>
+
+@if (!string.IsNullOrWhiteSpace(Model.Description))
+{
+    <p><strong>Beskrivning:</strong> @Model.Description</p>
+}
+else
+{
+    <p><strong>Beskrivning:</strong> (ingen beskrivning ännu)</p>
+}
+
+@if (!string.IsNullOrWhiteSpace(Model.ImageUrl))
+{
+    <img src="@Model.ImageUrl" alt="@Model.Title" style="max-width: 400px; height:auto;" />
+}
+else
+{
+    <p>(Ingen bild)</p>
+}
+
+<p>
+    <a asp-action="Index">Tillbaka</a>
+</p>

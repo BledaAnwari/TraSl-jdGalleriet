@@ -7,6 +7,10 @@ C:\Users\bleda\TraSlöjd\bin\Debug\net10.0\TraSlöjd.deps.json
 C:\Users\bleda\TraSlöjd\bin\Debug\net10.0\TraSlöjd.runtimeconfig.json
 C:\Users\bleda\TraSlöjd\bin\Debug\net10.0\TraSlöjd.dll
 C:\Users\bleda\TraSlöjd\bin\Debug\net10.0\TraSlöjd.pdb
+C:\Users\bleda\TraSlöjd\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\bleda\TraSlöjd\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\bleda\TraSlöjd\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.InMemory.dll
+C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\TraSlöjd.csproj.AssemblyReference.cache
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\rpswa.dswa.cache.json
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\TraSlöjd.GeneratedMSBuildEditorConfig.editorconfig
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\TraSlöjd.AssemblyInfoInputs.cache
@@ -91,6 +95,7 @@ C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\staticwebassets.development.json
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\staticwebassets.build.endpoints.json
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\TraSlöjd.csproj.Up2Date
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\TraSlöjd.dll
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\refint\TraSlöjd.dll
 C:\Users\bleda\TraSlöjd\obj\Debug\net10.0\TraSlöjd.pdb

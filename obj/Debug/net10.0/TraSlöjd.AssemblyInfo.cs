@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TraSlöjd")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8be9a4f74721bca9dbb56a3e2f557cbbfa062f33")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+856ab64d6302e4ac652cb39665168a4124b9c66c")]
 [assembly: System.Reflection.AssemblyProductAttribute("TraSlöjd")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TraSlöjd")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
